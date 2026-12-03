@@ -1,0 +1,45 @@
+.item-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.item-count__controls {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid var(--espresso);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.item-count__button {
+  width: 44px;
+  height: 44px;
+  font-size: 1.25rem;
+  background: transparent;
+  color: var(--espresso);
+  transition: background 0.2s;
+}
+
+.item-count__button:hover:not(:disabled) {
+  background: var(--sand);
+}
+
+.item-count__button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.item-count__value {
+  min-width: 2.5rem;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.item-count__hint {
+  flex-basis: 100%;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

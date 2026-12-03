@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Productos: lectura pública; solo se puede modificar el stock (al confirmar una compra)
+    match /products/{productId} {
+      allow read: if true;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['stock'])
+                    && request.resource.data.stock is int
+                    && request.resource.data.stock >= 0;
+    }
+
+    // Órdenes: solo se pueden crear, no leer ni modificar desde el cliente
+    match /orders/{orderId} {
+      allow create: if request.resource.data.keys().hasAll(['buyer', 'items', 'total', 'date'])
+                    && request.resource.data.total is number
+                    && request.resource.data.items.size() > 0;
+    }
+  }
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "title": "Colombia Huila",
+    "description": "Café de altura con notas a panela, cacao y frutos rojos. Tueste medio, ideal para filtrado y prensa francesa.",
+    "price": 14500,
+    "stock": 25,
+    "category": "granos",
+    "origin": "Huila, Colombia",
+    "weight": "250 g",
+    "image": "/img/colombia-huila.svg"
+  },
+  {
+    "title": "Etiopía Yirgacheffe",
+    "description": "Perfil floral y cítrico, con notas a jazmín, bergamota y durazno. Tueste claro para métodos de filtro.",
+    "price": 17900,
+    "stock": 12,
+    "category": "granos",
+    "origin": "Yirgacheffe, Etiopía",
+    "weight": "250 g",
+    "image": "/img/etiopia-yirgacheffe.svg"
+  },
+  {
+    "title": "Brasil Cerrado",
+    "description": "Cuerpo intenso, baja acidez y notas a chocolate con leche y avellanas. Perfecto para espresso.",
+    "price": 12900,
+    "stock": 30,
+    "category": "granos",
+    "origin": "Cerrado Mineiro, Brasil",
+    "weight": "250 g",
+    "image": "/img/brasil-cerrado.svg"
+  },
+  {
+    "title": "Guatemala Antigua",
+    "description": "Edición limitada de microlote. Notas a caramelo, especias y cítricos dulces.",
+    "price": 18900,
+    "stock": 0,
+    "category": "granos",
+    "origin": "Antigua, Guatemala",
+    "weight": "250 g",
+    "image": "/img/guatemala-antigua.svg"
+  },
+  {
+    "title": "Blend de la Casa (molido)",
+    "description": "Nuestra mezcla de Brasil y Colombia, molida para cafetera de filtro. Equilibrado y dulce.",
+    "price": 11500,
+    "stock": 40,
+    "category": "molido",
+    "origin": "Brasil y Colombia",
+    "weight": "250 g",
+    "image": "/img/blend-casa.svg"
+  },
+  {
+    "title": "Espresso Intenso (molido)",
+    "description": "Molienda fina para máquina espresso y moka. Tueste oscuro con notas a cacao amargo.",
+    "price": 12500,
+    "stock": 18,
+    "category": "molido",
+    "origin": "Brasil y Perú",
+    "weight": "250 g",
+    "image": "/img/espresso-intenso.svg"
+  },
+  {
+    "title": "Descafeinado Suave (molido)",
+    "description": "Descafeinado por proceso de agua suiza, sin químicos. Notas a nuez y miel.",
+    "price": 13200,
+    "stock": 9,
+    "category": "molido",
+    "origin": "México",
+    "weight": "250 g",
+    "image": "/img/descafeinado.svg"
+  },
+  {
+    "title": "Prensa Francesa 600 ml",
+    "description": "Cuerpo de vidrio borosilicato y filtro de acero inoxidable. Prepara hasta 4 tazas.",
+    "price": 28900,
+    "stock": 8,
+    "category": "cafeteras",
+    "weight": "600 ml",
+    "image": "/img/prensa-francesa.svg"
+  },
+  {
+    "title": "Cafetera Moka 6 tazas",
+    "description": "Cafetera italiana de aluminio para hornalla. El clásico café de la casa.",
+    "price": 32500,
+    "stock": 6,
+    "category": "cafeteras",
+    "weight": "6 tazas",
+    "image": "/img/moka.svg"
+  },
+  {
+    "title": "Dripper V60 cerámica",
+    "description": "Gotero cónico de cerámica para filtrado manual. Incluye 40 filtros de papel.",
+    "price": 24900,
+    "stock": 10,
+    "category": "cafeteras",
+    "weight": "1 a 2 tazas",
+    "image": "/img/dripper.svg"
+  },
+  {
+    "title": "Molinillo manual de muelas",
+    "description": "Muelas cónicas de acero con regulación de molienda. Ideal para espresso y filtro.",
+    "price": 45900,
+    "stock": 5,
+    "category": "accesorios",
+    "weight": "Capacidad 30 g",
+    "image": "/img/molinillo.svg"
+  },
+  {
+    "title": "Taza de cerámica artesanal",
+    "description": "Taza esmaltada hecha a mano por artesanos locales. Cada pieza es única.",
+    "price": 9800,
+    "stock": 20,
+    "category": "accesorios",
+    "weight": "300 ml",
+    "image": "/img/taza.svg"
+  },
+  {
+    "title": "Pava cuello de cisne",
+    "description": "Pava de acero inoxidable con pico fino para un vertido preciso en métodos de filtro.",
+    "price": 38900,
+    "stock": 4,
+    "category": "accesorios",
+    "weight": "1 litro",
+    "image": "/img/pava.svg"
+  }
+]

@@ -1,0 +1,133 @@
+.checkout__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.checkout__form,
+.checkout__summary {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.checkout__subtitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--espresso);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.field__label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.field input {
+  padding: 0.75rem 0.9rem;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  transition: border-color 0.2s;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.field__error {
+  font-size: 0.8rem;
+  color: #a33b12;
+}
+
+.checkout__error {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  background: #f3dcd0;
+  color: #8a3413;
+  font-size: 0.9rem;
+}
+
+.checkout__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+
+.checkout__list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.checkout__total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.checkout__back {
+  font-size: 0.9rem;
+  text-decoration: underline;
+  color: var(--muted);
+}
+
+.checkout-success {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.checkout-success__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e5ecd9;
+  color: #34471c;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.checkout-success__id {
+  font-family: ui-monospace, 'Cascadia Code', monospace;
+  font-size: 1.15rem;
+  padding: 0.8rem 1.2rem;
+  background: var(--espresso);
+  color: var(--cream);
+  border-radius: 10px;
+  word-break: break-all;
+}
+
+.checkout-success__detail {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 860px) {
+  .checkout__layout {
+    grid-template-columns: 1fr;
+  }
+}

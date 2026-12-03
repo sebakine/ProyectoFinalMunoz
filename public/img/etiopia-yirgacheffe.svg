@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#b9c7a3"/>
+<circle cx="330" cy="70" r="110" fill="#ffffff" opacity="0.18"/>
+<ellipse cx="200" cy="352" rx="120" ry="14" fill="#2b1d14" opacity="0.15"/>
+
+<path d="M118 110 L282 110 L300 345 L100 345 Z" fill="#3f5a36"/>
+<path d="M118 110 L282 110 L276 128 L124 128 Z" fill="#000" opacity="0.18"/>
+<rect x="130" y="84" width="140" height="30" rx="4" fill="#3f5a36"/>
+<rect x="130" y="84" width="140" height="8" fill="#000" opacity="0.15"/>
+<rect x="140" y="170" width="120" height="120" rx="8" fill="#fffaf3"/>
+<text x="200" y="212" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#2b1d14" text-anchor="middle">ETIOPÍA</text>
+<text x="200" y="236" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#8a7566" text-anchor="middle">YIRGACHEFFE</text>
+<ellipse cx="200" cy="262" rx="12" ry="8" fill="#5a4032"/><path d="M200 255 Q196 262 200 269" stroke="#fffaf3" stroke-width="2" fill="none"/>
+
+</svg>
