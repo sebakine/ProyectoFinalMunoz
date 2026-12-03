@@ -4,6 +4,8 @@ E-commerce de café de especialidad, cafeteras y accesorios. Es una **Single Pag
 
 Autor: **Muñoz**
 
+🔗 **Demo online:** https://proyecto-final-munoz.vercel.app
+
 ## Funcionalidades
 
 - **Catálogo dinámico**: los productos se leen de la colección `products` de Firestore.
